@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.btn{
+     width: 60px;
+    height: 80px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    box-shadow: 5px 2px 2px rgb(165, 163, 162);
+    font-weight: 600;
+}
+.btn:hover{
+    background-color : wheat;
+transition: all 0.3s ease-out;
+box-shadow: none;
+color: rgb(0, 0, 0);
+font-size: 15px;
+cursor: pointer;
+}
+
+.onbtn{
+    position: absolute;
+  bottom: 0;
+ 
+   right: 100px; 
+}
+.ofbtn{
+    position: absolute;
+  bottom: 0; 
+   right: 25px; 
+}
+
+@media (min-width<= 768px) {
+    .image-of{
+        height: 100vh;
+    }
+
+    
+}
+
+@media(width<=500px){
+    .clock{
+        width: 60px !important  ;
+    }
+    .clock-btn{
+        padding: 10px 10px !important;
+    }
+}
+.main{
+    display: flex;
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+}
+.clock{
+    width: 100px;
+    height: 80px;
+    /* background-color: pink;   */
+    /* justify-content: space-between; */
+    /* border: 2px solid red;   */
+    text-align: center;
+    color: white;
+}
+.btns{
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+
+}
+.clock-btn{
+    padding: 10px 25px;
+    border-radius: 10px;
+}
+.clock-btn:hover{
+     background-color : wheat;
+transition: all 0.3s ease-out;
+box-shadow: none;
+color: rgb(0, 0, 0);
+font-size: 15px;
+cursor: pointer;
+}
